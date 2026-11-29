@@ -1,0 +1,9 @@
+total 233104
+-rw-r--r-- 1 runner runner       417 Nov 29 07:50 SHA256SUMS.txt
+-rw-r--r-- 1 runner runner 104418071 Nov 29 07:50 gridcraft-0.20.0-macos-universal.dmg
+-rw-r--r-- 1 runner runner  63075393 Nov 29 07:50 gridcraft-0.20.0-windows-x64-portable.zip
+-rw-r--r-- 1 runner runner  50159616 Nov 29 07:50 gridcraft-0.20.0-windows-x64.msi
+-rw-r--r-- 1 runner runner  21036985 Nov 29 07:50 gridcraft-cli-0.20.0-macos-universal.zip
+26592 /home/runner/work/_temp/notes.md
+https://github.com/nerds-coach/nerds-grid/releases/tag/untagged-171be2b0bebd2e306870
+https://github.com/nerds-coach/nerds-grid/releases/tag/v0.20.0
